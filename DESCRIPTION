@@ -1,7 +1,7 @@
 Package: Calibre
 Title: Calibrated and powerful inference of cis-regulatory element--gene links
     from single-cell multiome data
-Version: 0.1.0
+Version: 0.99.0
 Authors@R: person("Chenxin", "Jiang", role = c("aut", "cre"),
     email = "cflorajiang@g.ucla.edu")
 Author: Chenxin Jiang [aut, cre]
